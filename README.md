@@ -28,6 +28,10 @@ You proved the idea with a prototype built in Claude, Cursor, Bolt or Lovable. B
 
 - [ ] **12. It can onboard Customer Two without you.** The test: a new customer signs up, pays, and uses it without you touching the database. If not, you have a demo, not a product.
 
+## Run a check
+
+On Supabase, items 3 and 5 can be checked with one read-only query: [supabase-rls-audit](https://github.com/devinium-dev/supabase-rls-audit) lists tables with RLS off, policies that let every row through, views that skip RLS, and SECURITY DEFINER functions anyone can call.
+
 ## Printable copy
 
 The web version, with a printable one-page copy, is at [devinium.com](https://devinium.com/resources/prototype-to-production-checklist/?utm_source=github&utm_medium=referral&utm_campaign=reach-checklist).
